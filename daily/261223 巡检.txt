@@ -57,7 +57,7 @@
   新疆维语：2 条
   新疆哈语：4 条
   延边卫视：4 条
-本次执行耗时：26 分 17 秒
+本次执行耗时：28 分 31 秒
 
 === 巡检明细 ===
 保留线路数：305  剔除线路数：111  新增线路数：0  基准线路数：419
@@ -132,4 +132,8 @@ need_search.json 需搜索频道：无（文件不存在，按规则4不做穷�
 
 === 线上校验结果 ===
 本地两处 channels.txt md5：178f8dd95ef5d9b129efd74074616bc1 / 178f8dd95ef5d9b129efd74074616bc1（一致）
-（发布后主链 HTTP 200 / 公网主链 md5 一致 / 备链缓存状态见下方补充）
+主链 channels.txt：HTTP 200，md5 178f8dd95ef5d9b129efd74074616bc1（与本地一致 ✓，jsDelivr CDN 校验一致）
+备链 raw channels.txt：HTTP 200，md5 178f8dd95ef5d9b129efd74074616bc1（与本地一致 ✓）
+M3U 主链/备链 yuchen.m3u：HTTP 200，md5 38bf54983f8cc914ccd63c15f959786d（与本地一致 ✓）
+内置副本 /workspace/IPTVPlayer/app/src/main/assets/channels.txt md5 与线上一致 ✓
+每日产物已归档到仓库 daily/261223 巡检.txt，HTTP 200 ✓
