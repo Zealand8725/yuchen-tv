@@ -1,0 +1,158 @@
+【屿宸TV 巡检日报】
+日期：2026-12-30
+频道数：62
+线路数：287
+各频道线路数：
+  CCTV1 综合：4 条
+  CCTV2 财经：6 条
+  CCTV3 综艺：7 条
+  CCTV4 中文国际：11 条
+  CCTV5 体育：5 条
+  CCTV6 电影：9 条
+  CCTV7 国防军事：6 条
+  CCTV8 电视剧：5 条
+  CCTV9 纪录：9 条
+  CCTV10 科教：9 条
+  CCTV11 戏曲：6 条
+  CCTV12 社会与法：5 条
+  CCTV13 新闻：7 条
+  CCTV14 少儿：6 条
+  CCTV15 音乐：12 条
+  CCTV17 农业农村：4 条
+  CGTN：3 条
+  湖南卫视：8 条
+  北京卫视：4 条
+  天津卫视：4 条
+  河北卫视：5 条
+  内蒙古卫视：7 条
+  辽宁卫视：8 条
+  吉林卫视：5 条
+  黑龙江卫视：6 条
+  上海东方卫视：7 条
+  江苏卫视：6 条
+  浙江卫视：4 条
+  安徽卫视：3 条
+  福建东南卫视：3 条
+  江西卫视：6 条
+  河南卫视：5 条
+  广西卫视：5 条
+  海南卫视：3 条
+  重庆卫视：4 条
+  四川卫视：3 条
+  贵州卫视：4 条
+  云南卫视：6 条
+  西藏卫视：3 条
+  陕西卫视：6 条
+  青海卫视：8 条
+  宁夏卫视：6 条
+  新疆卫视：4 条
+  兵团卫视：2 条
+  深圳卫视：1 条
+  内蒙古蒙语：1 条
+  西藏藏语：1 条
+  新疆维语：1 条
+  新疆哈语：3 条
+  延边卫视：4 条
+  山东卫视：2 条
+  湖北卫视：2 条
+  广东卫视：4 条
+  甘肃卫视：2 条
+  翡翠台：1 条
+  金鹰卡通：1 条
+  卡酷少儿：5 条
+  优漫卡通：1 条
+  哈哈炫动：1 条
+  嘉佳卡通：1 条
+  浙江少儿：6 条
+  江西少儿：1 条
+本次执行耗时：26 分 20 秒
+
+=== 保留/剔除/新增线路数 ===
+基准（线上 2026-12-29 频道表）：2056 条 / 80 频道
+保留：287 条；剔除：1769 条；新增：0 条（仅对现有频道巡检汰换，不新增频道与线路）
+剔除原因分布：timeout=418, HTTP 502=376, HTTP 403=194, empty-m3u8=116, slow_first_frame=108, HTTP 404=83, conn=81, ts-small(18)=66, probe_timeout=50, HTTP 503=49, empty=47, HTTP 500=37, HTTP 602=37, HTTP 400=33, ReadTimeout=16, decode_timeout=14, probe_fail=9, visual_bad=8, zj_rule_only_cztv_channel001=7, no-extinf=5, audio_ac3=4, first_frame_fail=2, ts-small(138)=2, zj_dup_norm=1, HTTP 302=1, HTTP 427=1, HTTP 410=1
+
+=== 每频道源1清晰度与首帧延迟 ===
+  CCTV1 综合：1920×1080  首帧 0.21s  长解码 ok_early_eof
+  CCTV2 财经：1920×1080  首帧 0.15s  长解码 ok_early_eof
+  CCTV3 综艺：1920×1080  首帧 0.22s  长解码 ok_early_eof
+  CCTV4 中文国际：1920×1080  首帧 0.14s  长解码 ok_early_eof
+  CCTV5 体育：1920×1080  首帧 0.28s  长解码 ok_early_eof
+  CCTV6 电影：1920×1080  首帧 0.15s  长解码 ok_early_eof
+  CCTV7 国防军事：1920×1080  首帧 0.16s  长解码 ok_early_eof
+  CCTV8 电视剧：1920×1080  首帧 0.27s  长解码 ok_early_eof
+  CCTV9 纪录：1920×1080  首帧 0.3s  长解码 ok_early_eof
+  CCTV10 科教：1920×1080  首帧 0.26s  长解码 ok_early_eof
+  CCTV11 戏曲：1920×1080  首帧 0.29s  长解码 ok_early_eof
+  CCTV12 社会与法：1920×1080  首帧 0.3s  长解码 ok_early_eof
+  CCTV13 新闻：1920×1080  首帧 0.25s  长解码 ok_early_eof
+  CCTV14 少儿：1920×1080  首帧 0.2s  长解码 ok_early_eof
+  CCTV15 音乐：1920×1080  首帧 0.24s  长解码 ok_early_eof
+  CCTV17 农业农村：1920×1080  首帧 0.14s  长解码 ok_early_eof
+  CGTN：1920×1080  首帧 0.39s  长解码 ok
+  湖南卫视：1920×1080  首帧 0.26s  长解码 ok_early_eof
+  北京卫视：1920×1080  首帧 0.37s  长解码 ok_early_eof
+  天津卫视：1920×1080  首帧 0.15s  长解码 ok_early_eof
+  河北卫视：1920×1080  首帧 0.34s  长解码 ok_early_eof
+  内蒙古卫视：1920×1080  首帧 0.59s  长解码 ok
+  辽宁卫视：1920×1080  首帧 0.2s  长解码 ok_early_eof
+  吉林卫视：1920×1080  首帧 0.31s  长解码 ok_early_eof
+  黑龙江卫视：1920×1080  首帧 0.21s  长解码 ok_early_eof
+  上海东方卫视：1920×1080  首帧 0.26s  长解码 ok
+  江苏卫视：1920×1080  首帧 0.22s  长解码 ok_early_eof
+  浙江卫视：1920×1080  首帧 0.2s  长解码 decode_timeout
+  安徽卫视：1920×1080  首帧 0.19s  长解码 ok_early_eof
+  福建东南卫视：1920×1080  首帧 0.57s  长解码 ok_early_eof
+  江西卫视：1920×1080  首帧 0.16s  长解码 ok_early_eof
+  河南卫视：1920×1080  首帧 0.82s  长解码 ok_early_eof
+  广西卫视：1920×1080  首帧 0.31s  长解码 ok_early_eof
+  海南卫视：1920×1080  首帧 0.41s  长解码 ok_early_eof
+  重庆卫视：1920×1080  首帧 0.18s  长解码 ok_early_eof
+  四川卫视：1920×1080  首帧 0.23s  长解码 ok_early_eof
+  贵州卫视：1920×1080  首帧 0.28s  长解码 ok_early_eof
+  云南卫视：1920×1080  首帧 0.14s  长解码 ok_early_eof
+  西藏卫视：720×576  首帧 0.39s  长解码 ok_early_eof
+  陕西卫视：1920×1080  首帧 0.27s  长解码 ok_early_eof
+  青海卫视：1920×1080  首帧 1.26s  长解码 ok
+  宁夏卫视：1920×1080  首帧 2.35s  长解码 ok
+  新疆卫视：1920×1080  首帧 2.56s  长解码 ok
+  兵团卫视：720×576  首帧 0.33s  长解码 ok
+  深圳卫视：720×576  首帧 0.95s  长解码 packet_corrupt
+  内蒙古蒙语：1920×1080  首帧 0.36s  长解码 ok
+  西藏藏语：1920×1080  首帧 0.58s  长解码 ok
+  新疆维语：850×480  首帧 0.5s  长解码 ok
+  新疆哈语：1920×1080  首帧 0.8s  长解码 stream_break
+  延边卫视：1920×1080  首帧 0.22s  长解码 ok_early_eof
+  山东卫视：1920×1080  首帧 0.49s  长解码 ok_early_eof
+  湖北卫视：1920×1080  首帧 2.87s  长解码 ok
+  广东卫视：1920×1080  首帧 0.34s  长解码 ok_early_eof
+  甘肃卫视：1920×1080  首帧 2.98s  长解码 ok_early_eof
+  翡翠台：720×576  首帧 0.14s  长解码 ok
+  金鹰卡通：720×576  首帧 0.2s  长解码 ok_early_eof
+  卡酷少儿：1920×1080  首帧 2.55s  长解码 ok_early_eof
+  优漫卡通：720×576  首帧 2.92s  长解码 ok_early_eof
+  哈哈炫动：720×576  首帧 0.67s  长解码 ok_early_eof
+  嘉佳卡通：720×576  首帧 2.98s  长解码 packet_corrupt
+  浙江少儿：1920×1080  首帧 0.45s  长解码 ok_early_eof
+  江西少儿：1280×720  首帧 2.57s  长解码 ok
+
+=== 长时解码对照结果（40s/条，保守修正后）===
+判定分布：ok_early_eof=205, packet_corrupt=99, ok=69, decode_timeout=25, stream_break=8, early_end=7
+确诊坏源沉底（bad_for_sort）：139 条；正常提前 EOF 与起始 PPS 告警不沉底
+低并发首帧复测：144 条中恢复 34 条（高并发限流误判修正）；最终首帧>3s 或失败剔除 110 条
+联系表逐格核对：抽样 121 格、成功截帧 115 格；确认测试卡/彩条/购物广告/纯色 17 格，本轮实际剔除 8 条
+特殊规则执行：浙江卫视仅保留官方 cztv channel001 1080p/720p（http+https 共 4 条）；湖南卫视 8 条均为普通 1080p/720p，无 4K；内蒙古蒙语官方源已保留
+
+=== 归入错配源 / 备用池 / 待搜索 ===
+实际归入错配源数：0（联系表未见可确认归属的错台源；异常均为测试卡/购物广告，按规则1剔除）
+备用池补齐频道与条数：0（backup_pool.json 无存量，未做新增补源）
+need_search.json 需搜索频道：无该文件，按步骤4不做穷尽搜索
+
+=== 线上校验结果 ===
+本地两处 channels.txt md5：b6eefb17dac949dd19a5ceb7bff1b76a / b6eefb17dac949dd19a5ceb7bff1b76a（一致 ✓）
+本地 yuchen.m3u md5：2c5e5d68671543b975f553b4c8f66212
+主链 cdn.jsdelivr.net @main/channels.txt：HTTP 200，md5 b6eefb17dac949dd19a5ceb7bff1b76a（与本地一致 ✓，jsDelivr 已 purge）
+备链 raw.githubusercontent.com main/channels.txt：HTTP 200，md5 b6eefb17dac949dd19a5ceb7bff1b76a（与本地一致 ✓）
+M3U raw.githubusercontent.com main/yuchen.m3u：HTTP 200，md5 2c5e5d68671543b975f553b4c8f66212（与本地一致 ✓）
+每日产物归档目标：仓库 daily/261230 巡检.txt（即本文件）
+发布说明：沙箱内自包含脚本 enc() 对查询串 ? 编码致 GET sha 404/422，已将 safe 参数修为 "/?=&" 后推送成功
