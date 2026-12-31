@@ -1,0 +1,166 @@
+【屿宸TV 巡检日报】
+日期：2027-01-01
+频道数：58
+线路数：208
+各频道线路数：
+  CCTV1 综合：4 条
+  CCTV2 财经：5 条
+  CCTV3 综艺：5 条
+  CCTV4 中文国际：12 条
+  CCTV5 体育：3 条
+  CCTV6 电影：8 条
+  CCTV7 国防军事：6 条
+  CCTV8 电视剧：3 条
+  CCTV9 纪录：9 条
+  CCTV10 科教：6 条
+  CCTV11 戏曲：3 条
+  CCTV12 社会与法：3 条
+  CCTV13 新闻：7 条
+  CCTV14 少儿：4 条
+  CCTV15 音乐：8 条
+  CCTV17 农业农村：4 条
+  CGTN：3 条
+  湖南卫视：3 条
+  北京卫视：3 条
+  天津卫视：3 条
+  河北卫视：4 条
+  内蒙古卫视：6 条
+  辽宁卫视：5 条
+  吉林卫视：3 条
+  黑龙江卫视：2 条
+  上海东方卫视：7 条
+  江苏卫视：3 条
+  浙江卫视：4 条
+  安徽卫视：2 条
+  福建东南卫视：3 条
+  江西卫视：4 条
+  河南卫视：3 条
+  广西卫视：3 条
+  海南卫视：3 条
+  重庆卫视：2 条
+  四川卫视：3 条
+  贵州卫视：4 条
+  云南卫视：3 条
+  西藏卫视：3 条
+  陕西卫视：3 条
+  青海卫视：6 条
+  宁夏卫视：4 条
+  新疆卫视：2 条
+  兵团卫视：2 条
+  内蒙古蒙语：1 条
+  西藏藏语：1 条
+  新疆维语：1 条
+  新疆哈语：2 条
+  延边卫视：4 条
+  山东卫视：1 条
+  广东卫视：2 条
+  金鹰卡通：1 条
+  卡酷少儿：2 条
+  哈哈炫动：1 条
+  浙江少儿：6 条
+本次执行耗时：16 分 22 秒
+
+=== 保留/剔除/新增线路数 ===
+基准（线上 2026-12-31 频道表）：220 条 / 58 频道
+保留：203 条；剔除：17 条；规则3自动找源补齐新增：5 条；最终：208 条
+剔除原因分布：slow_first_frame=8, probe_timeout=6, HTTP 502=1, decode_timeout=1, visual_bad=1
+
+=== 各频道源数变化（基准→巡检后→补源后）===
+  CCTV2 财经：6 → 4 → 5
+  CCTV4 中文国际：11 → 10 → 12
+  CCTV13 新闻：7 → 6 → 7
+  CCTV14 少儿：5 → 4 → 4
+  CCTV17 农业农村：4 → 3 → 4
+  辽宁卫视：6 → 5 → 5
+  黑龙江卫视：5 → 2 → 2
+  安徽卫视：3 → 2 → 2
+  云南卫视：5 → 3 → 3
+  陕西卫视：4 → 3 → 3
+
+=== 自动找源补源明细（规则3）===
+触发「源减少」频道数：19（含基准减少或低于最低保障线 央视3/卫视2），总缺口 27 条
+① 存量池回测：china_live.txt、src_iptvorg_cn.m3u、src_aptv.m3u、src_yuechan.m3u、pending_pool.json，共收集 84 条候选；首帧≤3s 13 条，40s 长解码 + 台标核对通过 5 条并补入：
+  + CCTV2 财经 | 存量池回测（china_live.txt / src_*.m3u / pending_pool.json） | 首帧 2.34s | h264/mp2 720x576 | 长解码 ok | http://183.11.239.36:808/hls/20/index.m3u8
+  + CCTV4 中文国际 | 存量池回测（china_live.txt / src_*.m3u / pending_pool.json） | 首帧 1.46s | h264/aac 800x600 | 长解码 ok | https://play.kankanlive.com/live/1698234936258960.m3u8
+  + CCTV4 中文国际 | 存量池回测（china_live.txt / src_*.m3u / pending_pool.json） | 首帧 1.17s | h264/mp2 720x576 | 长解码 ok | http://183.11.239.36:808/hls/22/index.m3u8
+  + CCTV13 新闻 | 存量池回测（china_live.txt / src_*.m3u / pending_pool.json） | 首帧 1.48s | h264/aac 800x600 | 长解码 ok | https://play.kankanlive.com/live/1698423543275916.m3u8
+  + CCTV17 农业农村 | 存量池回测（china_live.txt / src_*.m3u / pending_pool.json） | 首帧 1.83s | h264/aac 720x576 | 长解码 ok | https://play.kankanlive.com/live/1698423272597921.m3u8
+② 公开清单主动搜索：iptv-org cn.m3u/hk.m3u、fanmingming itv/index/ipv6.m3u，按频道名匹配 49 条候选；首帧≤3s 0 条（gslbserv.itv.cmvideo.cn 运营商源返回 HTTP 403 鉴权拒绝、海外源超时/不可达），0 条通过规则1，未强行补入。
+③ 补源未果频道如实记录：CCTV2 财经（源减少 2 条、低于保障线 1 条）、CCTV14 少儿（源减少 1 条、低于保障线 1 条）、辽宁卫视（源减少 1 条、低于保障线 1 条）、黑龙江卫视（源减少 3 条、低于保障线 3 条）、安徽卫视（源减少 1 条、低于保障线 1 条）、云南卫视（源减少 2 条、低于保障线 2 条）、陕西卫视（源减少 1 条、低于保障线 1 条）、深圳卫视（源减少 1 条、低于保障线 2 条）、内蒙古蒙语（源减少 0 条、低于保障线 1 条）、西藏藏语（源减少 0 条、低于保障线 1 条）、新疆维语（源减少 0 条、低于保障线 1 条）、山东卫视（源减少 0 条、低于保障线 1 条）、翡翠台（源减少 1 条、低于保障线 2 条）、金鹰卡通（源减少 0 条、低于保障线 1 条）、哈哈炫动（源减少 0 条、低于保障线 1 条）、江西少儿（源减少 1 条、低于保障线 2 条）
+
+=== 每频道源1清晰度与首帧延迟 ===
+  CCTV1 综合：1920×1080  首帧 0.2s  长解码 ok_early_eof
+  CCTV2 财经：1920×1080  首帧 0.32s  长解码 ok_early_eof
+  CCTV3 综艺：1920×1080  首帧 0.2s  长解码 ok_early_eof
+  CCTV4 中文国际：1920×1080  首帧 0.17s  长解码 ok_early_eof
+  CCTV5 体育：1920×1080  首帧 0.16s  长解码 ok_early_eof
+  CCTV6 电影：1920×1080  首帧 0.17s  长解码 ok_early_eof
+  CCTV7 国防军事：1920×1080  首帧 0.19s  长解码 ok_early_eof
+  CCTV8 电视剧：1920×1080  首帧 0.13s  长解码 ok_early_eof
+  CCTV9 纪录：1920×1080  首帧 0.18s  长解码 ok_early_eof
+  CCTV10 科教：1920×1080  首帧 0.34s  长解码 ok_early_eof
+  CCTV11 戏曲：1920×1080  首帧 0.31s  长解码 ok_early_eof
+  CCTV12 社会与法：1920×1080  首帧 0.19s  长解码 ok_early_eof
+  CCTV13 新闻：1920×1080  首帧 0.13s  长解码 ok_early_eof
+  CCTV14 少儿：1920×1080  首帧 0.19s  长解码 ok_early_eof
+  CCTV15 音乐：1920×1080  首帧 0.21s  长解码 ok_early_eof
+  CCTV17 农业农村：1920×1080  首帧 0.22s  长解码 ok_early_eof
+  CGTN：1920×1080  首帧 0.41s  长解码 ok
+  湖南卫视：1920×1080  首帧 0.13s  长解码 ok_early_eof
+  北京卫视：1920×1080  首帧 0.17s  长解码 ok_early_eof
+  天津卫视：1920×1080  首帧 0.23s  长解码 ok_early_eof
+  河北卫视：1920×1080  首帧 0.27s  长解码 ok_early_eof
+  内蒙古卫视：1920×1080  首帧 0.49s  长解码 ok_early_eof
+  辽宁卫视：1920×1080  首帧 0.34s  长解码 ok_early_eof
+  吉林卫视：1920×1080  首帧 0.26s  长解码 ok_early_eof
+  黑龙江卫视：1920×1080  首帧 0.15s  长解码 ok_early_eof
+  上海东方卫视：1920×1080  首帧 0.26s  长解码 ok_early_eof
+  江苏卫视：1920×1080  首帧 0.12s  长解码 ok_early_eof
+  浙江卫视：1920×1080  首帧 0.2s  长解码 decode_timeout
+  安徽卫视：1920×1080  首帧 0.33s  长解码 ok_early_eof
+  福建东南卫视：1920×1080  首帧 0.52s  长解码 ok_early_eof
+  江西卫视：1920×1080  首帧 0.18s  长解码 ok_early_eof
+  河南卫视：1920×1080  首帧 0.3s  长解码 ok_early_eof
+  广西卫视：1920×1080  首帧 0.21s  长解码 ok_early_eof
+  海南卫视：1920×1080  首帧 0.33s  长解码 ok_early_eof
+  重庆卫视：1920×1080  首帧 0.26s  长解码 ok_early_eof
+  四川卫视：1920×1080  首帧 0.26s  长解码 ok_early_eof
+  贵州卫视：1920×1080  首帧 0.25s  长解码 ok_early_eof
+  云南卫视：1920×1080  首帧 0.63s  长解码 ok_early_eof
+  西藏卫视：1920×1080  首帧 1.41s  长解码 ok
+  陕西卫视：1920×1080  首帧 0.24s  长解码 ok_early_eof
+  青海卫视：720×576  首帧 0.17s  长解码 ok_early_eof
+  宁夏卫视：720×576  首帧 0.2s  长解码 ok_early_eof
+  新疆卫视：720×576  首帧 0.36s  长解码 ok_early_eof
+  兵团卫视：720×576  首帧 0.52s  长解码 ok
+  内蒙古蒙语：1920×1080  首帧 0.35s  长解码 ok_early_eof
+  西藏藏语：1920×1080  首帧 0.61s  长解码 ok
+  新疆维语：850×480  首帧 0.56s  长解码 ok
+  新疆哈语：1920×1080  首帧 2.14s  长解码 packet_corrupt
+  延边卫视：1920×1080  首帧 0.2s  长解码 ok_early_eof
+  山东卫视：1920×1080  首帧 0.26s  长解码 ok_early_eof
+  广东卫视：1920×1080  首帧 0.17s  长解码 ok_early_eof
+  金鹰卡通：720×576  首帧 0.26s  长解码 ok_early_eof
+  卡酷少儿：1280×720  首帧 2.82s  长解码 ok_early_eof
+  哈哈炫动：720×576  首帧 0.59s  长解码 ok_early_eof
+  浙江少儿：1920×1080  首帧 0.41s  长解码 ok_early_eof
+
+=== 长时解码对照结果（40s/条，保守修正后）===
+判定分布：ok_early_eof=90, packet_corrupt=73, ok=37, decode_timeout=15, early_end=2
+确诊坏源沉底（bad_for_sort）：90 条；正常提前 EOF 不沉底
+低并发首帧复测：24 条中恢复 16 条（高并发限流误判修正）；最终首帧>3s 或失败剔除 8 条
+联系表逐格核对：抽样 106 格，成功截帧 106 格；确认彩条测试卡 1 格（106 江西少儿 http://107.150.60.122/live/jxtv6.m3u8）并剔除
+特殊规则执行：浙江卫视仅保留官方 cztv channel001 1080p/720p（http+https 共4条）；湖南卫视 3 条均普通 1080p/720p 无4K；内蒙古蒙语官方源已保留；纯音频 URL 0 条
+
+=== 归入错配源 / 备用池 / 待搜索 ===
+实际归入错配源数：0（联系表未见可确认归属的错台源；异常为彩条测试卡，按规则1剔除）
+备用池补齐频道与条数：0（backup_pool.json / relocate_pool.json 不存在，仅存量公开清单回测补入 5 条）
+need_search.json 需搜索频道：CCTV2 财经、CCTV14 少儿、辽宁卫视、黑龙江卫视、安徽卫视、云南卫视、陕西卫视、深圳卫视、内蒙古蒙语、西藏藏语、新疆维语、山东卫视、翡翠台、金鹰卡通、哈哈炫动、江西少儿
+
+=== 线上校验结果 ===
+本地两处 channels.txt md5：61763cdbd7dcdab181d072d55cd40700 / 61763cdbd7dcdab181d072d55cd40700（一致 ✓）
+本地 yuchen.m3u md5：bd4d83eb6c5292e09f67ea24a1a548a5
+主链 cdn.jsdelivr.net @main/channels.txt：HTTP 200，md5 61763cdbd7dcdab181d072d55cd40700（与本地一致 ✓，jsDelivr 已 purge）
+备链 raw.githubusercontent.com main/channels.txt：HTTP 200，md5 61763cdbd7dcdab181d072d55cd40700（与本地一致 ✓）
+M3U raw.githubusercontent.com main/yuchen.m3u：HTTP 200，md5 bd4d83eb6c5292e09f67ea24a1a548a5（与本地一致 ✓）
+每日产物归档目标：仓库 daily/270101 巡检.txt（即本文件）
