@@ -58,7 +58,7 @@
   卡酷少儿：1 条
   哈哈炫动：1 条
   浙江少儿：6 条
-本次执行耗时：33 分 3 秒
+本次执行耗时：33 分 28 秒
 
 === 保留/剔除/新增线路数 ===
 基准（线上 2027-01-01 频道表）：208 条 / 55 频道
@@ -153,4 +153,6 @@
 need_search.json 需搜索频道：CCTV4 中文国际、CCTV9 纪录、CCTV13 新闻、CCTV17 农业农村、内蒙古卫视、江苏卫视、广西卫视、宁夏卫视、内蒙古蒙语、西藏藏语、新疆维语、山东卫视、金鹰卡通、卡酷少儿、哈哈炫动
 
 === 线上校验结果 ===
-（发布前生成，待步骤6推送后回填真实校验结果）
+  主链 channels.txt：HTTP 200，在线 md5=c67ada8e1ec3520cbcc20fa31be3eec2，本地 md5=c67ada8e1ec3520cbcc20fa31be3eec2，一致=True；https://cdn.jsdelivr.net/gh/Zealand8725/yuchen-tv@main/channels.txt
+  备链 channels.txt：HTTP 200，在线 md5=c67ada8e1ec3520cbcc20fa31be3eec2，本地 md5=c67ada8e1ec3520cbcc20fa31be3eec2，一致=True；https://raw.githubusercontent.com/Zealand8725/yuchen-tv/main/channels.txt
+  M3U yuchen.m3u：HTTP 200，在线 md5=8c45318606a169fb0c9756bb11ce728d，本地 md5=8c45318606a169fb0c9756bb11ce728d，一致=True；https://raw.githubusercontent.com/Zealand8725/yuchen-tv/main/yuchen.m3u
